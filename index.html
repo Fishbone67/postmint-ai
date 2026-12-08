@@ -22,7 +22,7 @@
     }
     *{margin:0;padding:0;box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
     a{color:var(--teal);text-decoration:none}
     .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
     /* Nav */
@@ -38,6 +38,8 @@
     .btn-primary:hover{background:var(--teal-dark)}
     .btn-ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
     .btn-sm{padding:7px 14px;font-size:13px}
+    .lang-toggle{background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:12.5px;font-weight:600;padding:5px 10px;cursor:pointer;margin-left:4px}
+    .lang-toggle:hover{color:var(--teal);border-color:var(--teal)}
     /* Hero */
     .hero{padding:80px 0 60px;text-align:center}
     .hero h1{font-size:clamp(32px,5vw,52px);line-height:1.15;font-weight:800;letter-spacing:-.02em;max-width:820px;margin:0 auto}
@@ -112,34 +114,35 @@
   <div class="wrap nav-inner">
     <a class="logo" href="#top"><span class="logo-mark">P</span>PostMint AI</a>
     <div class="nav-links">
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-sm" href="#pricing">Join Waitlist</a>
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#how" data-i18n="nav_how">How it works</a>
+      <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="#pricing" data-i18n="nav_waitlist">Join Waitlist</a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">中文</button>
     </div>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <h1>The AI agent that runs your social accounts. <em>One person, dozens of accounts.</em></h1>
-    <p class="sub">PostMint AI schedules, generates and auto-publishes your content across every major platform — so you sell saved hours, not extra headcount.</p>
+    <h1 data-i18n-html="hero_h1">The AI agent that runs your social accounts. <em>One person, dozens of accounts.</em></h1>
+    <p class="sub" data-i18n="hero_sub">PostMint AI schedules, generates and auto-publishes your content across every major platform — so you sell saved hours, not extra headcount.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="#pricing">Join Waitlist</a>
-      <a class="btn btn-ghost" href="#how">See how it works</a>
+      <a class="btn btn-primary" href="#pricing" data-i18n="cta_waitlist">Join Waitlist</a>
+      <a class="btn btn-ghost" href="#how" data-i18n="cta_how">See how it works</a>
     </div>
-    <p class="badge-note">🚧 In active development — waitlist open, public launch coming soon.</p>
+    <p class="badge-note" data-i18n="badge_note">🚧 In active development — waitlist open, public launch coming soon.</p>
 
     <div class="mock" aria-hidden="true">
       <div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span></div>
       <div class="mock-body">
         <div class="mock-col">
-          <h4>Publish to</h4>
+          <h4 data-i18n="mock_publish">Publish to</h4>
           <span class="chip">X</span><span class="chip">Instagram</span><span class="chip">LinkedIn</span><span class="chip">TikTok</span><span class="chip">YouTube</span><span class="chip">Facebook</span><span class="chip">Pinterest</span><span class="chip">Reddit</span><span class="chip">Threads</span>
         </div>
         <div class="mock-col">
-          <h4>This week · auto-scheduled</h4>
+          <h4 data-i18n="mock_week">This week · auto-scheduled</h4>
           <div class="sched">
             <span class="on"></span><span></span><span class="ai"></span><span class="on"></span><span></span><span class="on"></span><span></span>
             <span></span><span class="ai"></span><span class="on"></span><span></span><span class="ai"></span><span></span><span class="on"></span>
@@ -154,8 +157,8 @@
 <section id="platforms" style="padding-top:24px">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Every platform. One calendar.</h2>
-      <p>Plan once, publish everywhere your audience lives.</p>
+      <h2 data-i18n="plat_h2">Every platform. One calendar.</h2>
+      <p data-i18n="plat_p">Plan once, publish everywhere your audience lives.</p>
     </div>
     <div class="plat-row">
       <span class="plat">𝕏 X</span><span class="plat">Facebook</span><span class="plat">Instagram</span><span class="plat">LinkedIn</span><span class="plat">TikTok</span><span class="plat">YouTube</span><span class="plat">Pinterest</span><span class="plat">Reddit</span><span class="plat">Threads</span>
@@ -166,16 +169,16 @@
 <section id="features" style="background:#f5f5f0">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Built like a team, priced like a tool</h2>
-      <p>The agent handles the busywork of content operations end to end.</p>
+      <h2 data-i18n="feat_h2">Built like a team, priced like a tool</h2>
+      <p data-i18n="feat_p">The agent handles the busywork of content operations end to end.</p>
     </div>
     <div class="grid3">
-      <div class="card"><div class="ico">🗓️</div><h3>Multi-platform scheduling calendar</h3><p>Drag-and-drop a unified calendar. Queue weeks of content across nine platforms in minutes.</p></div>
-      <div class="card"><div class="ico">✨</div><h3>AI content generation</h3><p>Generate platform-native captions, hooks and hashtags from a single idea or link.</p></div>
-      <div class="card"><div class="ico">🚀</div><h3>Agent auto-publishing</h3><p>The agent posts on schedule, retries failures and keeps each account's voice consistent.</p></div>
-      <div class="card"><div class="ico">📊</div><h3>Analytics that talk</h3><p>Track reach and engagement per account, and ask questions about your data in plain English.</p></div>
-      <div class="card"><div class="ico">👥</div><h3>Team collaboration</h3><p>Workspaces, roles and approval flows — clients review before anything goes live.</p></div>
-      <div class="card"><div class="ico">🔌</div><h3>API access</h3><p>Drive scheduling and publishing programmatically from your own stack.</p></div>
+      <div class="card"><div class="ico">🗓️</div><h3 data-i18n="feat1_t">Multi-platform scheduling calendar</h3><p data-i18n="feat1_d">Drag-and-drop a unified calendar. Queue weeks of content across nine platforms in minutes.</p></div>
+      <div class="card"><div class="ico">✨</div><h3 data-i18n="feat2_t">AI content generation</h3><p data-i18n="feat2_d">Generate platform-native captions, hooks and hashtags from a single idea or link.</p></div>
+      <div class="card"><div class="ico">🚀</div><h3 data-i18n="feat3_t">Agent auto-publishing</h3><p data-i18n="feat3_d">The agent posts on schedule, retries failures and keeps each account's voice consistent.</p></div>
+      <div class="card"><div class="ico">📊</div><h3 data-i18n="feat4_t">Analytics that talk</h3><p data-i18n="feat4_d">Track reach and engagement per account, and ask questions about your data in plain English.</p></div>
+      <div class="card"><div class="ico">👥</div><h3 data-i18n="feat5_t">Team collaboration</h3><p data-i18n="feat5_d">Workspaces, roles and approval flows — clients review before anything goes live.</p></div>
+      <div class="card"><div class="ico">🔌</div><h3 data-i18n="feat6_t">API access</h3><p data-i18n="feat6_d">Drive scheduling and publishing programmatically from your own stack.</p></div>
     </div>
   </div>
 </section>
@@ -183,13 +186,13 @@
 <section id="how">
   <div class="wrap">
     <div class="sec-head">
-      <h2>How it works</h2>
-      <p>Three steps from idea to published.</p>
+      <h2 data-i18n="how_h2">How it works</h2>
+      <p data-i18n="how_p">Three steps from idea to published.</p>
     </div>
     <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Connect accounts</h3><p>Link your social accounts securely. Each one gets its own voice profile and posting rules.</p></div>
-      <div class="step"><div class="num">2</div><h3>Describe your plan</h3><p>Tell the agent what to post, how often and where — or drop in ideas and let it draft the calendar.</p></div>
-      <div class="step"><div class="num">3</div><h3>The agent runs it</h3><p>It generates, schedules and publishes automatically. You review, approve or let it run hands-free.</p></div>
+      <div class="step"><div class="num">1</div><h3 data-i18n="step1_t">Connect accounts</h3><p data-i18n="step1_d">Link your social accounts securely. Each one gets its own voice profile and posting rules.</p></div>
+      <div class="step"><div class="num">2</div><h3 data-i18n="step2_t">Describe your plan</h3><p data-i18n="step2_d">Tell the agent what to post, how often and where — or drop in ideas and let it draft the calendar.</p></div>
+      <div class="step"><div class="num">3</div><h3 data-i18n="step3_t">The agent runs it</h3><p data-i18n="step3_d">It generates, schedules and publishes automatically. You review, approve or let it run hands-free.</p></div>
     </div>
   </div>
 </section>
@@ -197,49 +200,49 @@
 <section id="pricing" style="background:#f5f5f0">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Simple pricing</h2>
-      <p>Start free. Upgrade when the agent is earning its keep.</p>
+      <h2 data-i18n="price_h2">Simple pricing</h2>
+      <p data-i18n="price_p">Start free. Upgrade when the agent is earning its keep.</p>
     </div>
     <div class="plans">
       <div class="plan">
         <h3>Free</h3>
         <div class="price">$0</div>
-        <p style="font-size:13px;color:var(--muted)">For trying it out</p>
+        <p style="font-size:13px;color:var(--muted)" data-i18n="plan_free_desc">For trying it out</p>
         <ul>
-          <li>2 connected accounts</li>
-          <li>10 scheduled posts / month</li>
-          <li>Basic AI drafts</li>
-          <li>Community support</li>
+          <li data-i18n="free_l1">2 connected accounts</li>
+          <li data-i18n="free_l2">10 scheduled posts / month</li>
+          <li data-i18n="free_l3">Basic AI drafts</li>
+          <li data-i18n="free_l4">Community support</li>
         </ul>
-        <button class="btn soon" disabled aria-label="Free plan coming soon">Coming Soon</button>
-        <p class="soon-note">Payments not open yet — launch updates on X below.</p>
+        <button class="btn soon" disabled data-i18n="coming_soon">Coming Soon</button>
+        <p class="soon-note" data-i18n="soon_note">Payments not open yet — launch updates on X below.</p>
       </div>
       <div class="plan hot">
-        <span class="tag">MOST POPULAR</span>
+        <span class="tag" data-i18n="tag_popular">MOST POPULAR</span>
         <h3>Pro</h3>
-        <div class="price">$19<small>/mo</small></div>
-        <p style="font-size:13px;color:var(--muted)">For solo operators</p>
+        <div class="price">$19<small data-i18n="per_mo">/mo</small></div>
+        <p style="font-size:13px;color:var(--muted)" data-i18n="plan_pro_desc">For solo operators</p>
         <ul>
-          <li>10 connected accounts</li>
-          <li>Unlimited scheduling</li>
-          <li>Advanced AI generation</li>
-          <li>Analytics &amp; best-time posting</li>
+          <li data-i18n="pro_l1">10 connected accounts</li>
+          <li data-i18n="pro_l2">Unlimited scheduling</li>
+          <li data-i18n="pro_l3">Advanced AI generation</li>
+          <li data-i18n="pro_l4">Analytics &amp; best-time posting</li>
         </ul>
-        <button class="btn soon" disabled aria-label="Pro plan coming soon">Coming Soon</button>
-        <p class="soon-note">Payments not open yet — launch updates on X below.</p>
+        <button class="btn soon" disabled data-i18n="coming_soon2">Coming Soon</button>
+        <p class="soon-note" data-i18n="soon_note2">Payments not open yet — launch updates on X below.</p>
       </div>
       <div class="plan">
         <h3>Ultimate</h3>
-        <div class="price">$49<small>/mo</small></div>
-        <p style="font-size:13px;color:var(--muted)">For agencies &amp; teams</p>
+        <div class="price">$49<small data-i18n="per_mo2">/mo</small></div>
+        <p style="font-size:13px;color:var(--muted)" data-i18n="plan_ult_desc">For agencies &amp; teams</p>
         <ul>
-          <li>Unlimited accounts</li>
-          <li>Team roles &amp; approvals</li>
-          <li>API access</li>
-          <li>Priority support</li>
+          <li data-i18n="ult_l1">Unlimited accounts</li>
+          <li data-i18n="ult_l2">Team roles &amp; approvals</li>
+          <li data-i18n="ult_l3">API access</li>
+          <li data-i18n="ult_l4">Priority support</li>
         </ul>
-        <button class="btn soon" disabled aria-label="Ultimate plan coming soon">Coming Soon</button>
-        <p class="soon-note">Payments not open yet — launch updates on X below.</p>
+        <button class="btn soon" disabled data-i18n="coming_soon3">Coming Soon</button>
+        <p class="soon-note" data-i18n="soon_note3">Payments not open yet — launch updates on X below.</p>
       </div>
     </div>
   </div>
@@ -247,13 +250,13 @@
 
 <section id="faq">
   <div class="wrap">
-    <div class="sec-head"><h2>FAQ</h2></div>
+    <div class="sec-head"><h2 data-i18n="faq_h2">FAQ</h2></div>
     <div class="faq">
-      <details open><summary>When does PostMint AI launch?</summary><p>The product is in active development. Join the waitlist and follow us on X — waitlist members get access first.</p></details>
-      <details><summary>Which platforms will be supported?</summary><p>X, Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Reddit and Threads are planned for the roadmap. Supported platforms will be clearly listed at launch — we only advertise what actually works.</p></details>
-      <details><summary>How is this different from a regular scheduler?</summary><p>A scheduler waits for you to fill it. PostMint's agent plans, drafts and publishes on its own within the rules you set — the value is saved headcount, not another dashboard.</p></details>
-      <details><summary>Can I use it for client accounts?</summary><p>Yes — the Pro and Ultimate tiers are designed for managing multiple accounts, with team roles and approval flows on the Ultimate plan.</p></details>
-      <details><summary>How much will it cost?</summary><p>Free, Pro at $19/month and Ultimate at $49/month are the planned tiers. Final pricing may adjust at launch; early waitlist members lock in launch pricing.</p></details>
+      <details open><summary data-i18n="faq1_q">When does PostMint AI launch?</summary><p data-i18n="faq1_a">The product is in active development. Join the waitlist and follow us on X — waitlist members get access first.</p></details>
+      <details><summary data-i18n="faq2_q">Which platforms will be supported?</summary><p data-i18n="faq2_a">X, Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Reddit and Threads are planned for the roadmap. Supported platforms will be clearly listed at launch — we only advertise what actually works.</p></details>
+      <details><summary data-i18n="faq3_q">How is this different from a regular scheduler?</summary><p data-i18n="faq3_a">A scheduler waits for you to fill it. PostMint's agent plans, drafts and publishes on its own within the rules you set — the value is saved headcount, not another dashboard.</p></details>
+      <details><summary data-i18n="faq4_q">Can I use it for client accounts?</summary><p data-i18n="faq4_a">Yes — the Pro and Ultimate tiers are designed for managing multiple accounts, with team roles and approval flows on the Ultimate plan.</p></details>
+      <details><summary data-i18n="faq5_q">How much will it cost?</summary><p data-i18n="faq5_a">Free, Pro at $19/month and Ultimate at $49/month are the planned tiers. Final pricing may adjust at launch; early waitlist members lock in launch pricing.</p></details>
     </div>
   </div>
 </section>
@@ -265,12 +268,110 @@
       <div class="foot-links">
         <a href="https://github.com/fishbone67" target="_blank" rel="noopener">GitHub</a>
         <a href="https://x.com/Fishbonephxd" target="_blank" rel="noopener">X (Twitter)</a>
-        <a href="#pricing">Join Waitlist</a>
+        <a href="#pricing" data-i18n="nav_waitlist2">Join Waitlist</a>
       </div>
     </div>
-    <p class="foot-note">© 2026 PostMint AI. All rights reserved. PostMint AI is an independent product and is not affiliated with, endorsed by, or sponsored by X, Meta, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit or Threads. Platform names are used for descriptive purposes only. Product features described are in development; availability at launch may vary.</p>
+    <p class="foot-note" data-i18n="foot_note">© 2026 PostMint AI. All rights reserved. PostMint AI is an independent product and is not affiliated with, endorsed by, or sponsored by X, Meta, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit or Threads. Platform names are used for descriptive purposes only. Product features described are in development; availability at launch may vary.</p>
   </div>
 </footer>
+
+<script>
+(function(){
+  var I18N = {
+    en: {
+      nav_features:"Features", nav_how:"How it works", nav_pricing:"Pricing", nav_faq:"FAQ",
+      nav_waitlist:"Join Waitlist", nav_waitlist2:"Join Waitlist",
+      hero_h1:'The AI agent that runs your social accounts. <em>One person, dozens of accounts.</em>',
+      hero_sub:"PostMint AI schedules, generates and auto-publishes your content across every major platform — so you sell saved hours, not extra headcount.",
+      cta_waitlist:"Join Waitlist", cta_how:"See how it works",
+      badge_note:"🚧 In active development — waitlist open, public launch coming soon.",
+      mock_publish:"Publish to", mock_week:"This week · auto-scheduled",
+      plat_h2:"Every platform. One calendar.", plat_p:"Plan once, publish everywhere your audience lives.",
+      feat_h2:"Built like a team, priced like a tool", feat_p:"The agent handles the busywork of content operations end to end.",
+      feat1_t:"Multi-platform scheduling calendar", feat1_d:"Drag-and-drop a unified calendar. Queue weeks of content across nine platforms in minutes.",
+      feat2_t:"AI content generation", feat2_d:"Generate platform-native captions, hooks and hashtags from a single idea or link.",
+      feat3_t:"Agent auto-publishing", feat3_d:"The agent posts on schedule, retries failures and keeps each account's voice consistent.",
+      feat4_t:"Analytics that talk", feat4_d:"Track reach and engagement per account, and ask questions about your data in plain English.",
+      feat5_t:"Team collaboration", feat5_d:"Workspaces, roles and approval flows — clients review before anything goes live.",
+      feat6_t:"API access", feat6_d:"Drive scheduling and publishing programmatically from your own stack.",
+      how_h2:"How it works", how_p:"Three steps from idea to published.",
+      step1_t:"Connect accounts", step1_d:"Link your social accounts securely. Each one gets its own voice profile and posting rules.",
+      step2_t:"Describe your plan", step2_d:"Tell the agent what to post, how often and where — or drop in ideas and let it draft the calendar.",
+      step3_t:"The agent runs it", step3_d:"It generates, schedules and publishes automatically. You review, approve or let it run hands-free.",
+      price_h2:"Simple pricing", price_p:"Start free. Upgrade when the agent is earning its keep.",
+      plan_free_desc:"For trying it out", free_l1:"2 connected accounts", free_l2:"10 scheduled posts / month", free_l3:"Basic AI drafts", free_l4:"Community support",
+      tag_popular:"MOST POPULAR", per_mo:"/mo", plan_pro_desc:"For solo operators",
+      pro_l1:"10 connected accounts", pro_l2:"Unlimited scheduling", pro_l3:"Advanced AI generation", pro_l4:"Analytics & best-time posting",
+      plan_ult_desc:"For agencies & teams",
+      ult_l1:"Unlimited accounts", ult_l2:"Team roles & approvals", ult_l3:"API access", ult_l4:"Priority support",
+      coming_soon:"Coming Soon", coming_soon2:"Coming Soon", coming_soon3:"Coming Soon",
+      soon_note:"Payments not open yet — launch updates on X below.", soon_note2:"Payments not open yet — launch updates on X below.", soon_note3:"Payments not open yet — launch updates on X below.",
+      faq_h2:"FAQ",
+      faq1_q:"When does PostMint AI launch?", faq1_a:"The product is in active development. Join the waitlist and follow us on X — waitlist members get access first.",
+      faq2_q:"Which platforms will be supported?", faq2_a:"X, Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Reddit and Threads are planned for the roadmap. Supported platforms will be clearly listed at launch — we only advertise what actually works.",
+      faq3_q:"How is this different from a regular scheduler?", faq3_a:"A scheduler waits for you to fill it. PostMint's agent plans, drafts and publishes on its own within the rules you set — the value is saved headcount, not another dashboard.",
+      faq4_q:"Can I use it for client accounts?", faq4_a:"Yes — the Pro and Ultimate tiers are designed for managing multiple accounts, with team roles and approval flows on the Ultimate plan.",
+      faq5_q:"How much will it cost?", faq5_a:"Free, Pro at $19/month and Ultimate at $49/month are the planned tiers. Final pricing may adjust at launch; early waitlist members lock in launch pricing.",
+      foot_note:"© 2026 PostMint AI. All rights reserved. PostMint AI is an independent product and is not affiliated with, endorsed by, or sponsored by X, Meta, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit or Threads. Platform names are used for descriptive purposes only. Product features described are in development; availability at launch may vary."
+    },
+    zh: {
+      nav_features:"功能", nav_how:"如何运作", nav_pricing:"定价", nav_faq:"常见问题",
+      nav_waitlist:"加入候补名单", nav_waitlist2:"加入候补名单",
+      hero_h1:'替你管账号的 AI 智能体。<em>一个人，管几十个号。</em>',
+      hero_sub:"PostMint AI 把你的内容排期、生成、自动发布到所有主流平台——卖的不是新鲜，是省下来的人力。",
+      cta_waitlist:"加入候补名单", cta_how:"看看怎么运作",
+      badge_note:"🚧 功能开发中——候补名单已开放，正式上线即将到来。",
+      mock_publish:"发布到", mock_week:"本周 · 自动排期",
+      plat_h2:"所有平台，一张日历。", plat_p:"排一次计划，发到你的受众在的每个角落。",
+      feat_h2:"像一个团队，价格像一款工具", feat_p:"智能体端到端包办内容运营的琐碎活。",
+      feat1_t:"多平台排期日历", feat1_d:"拖拽式统一日历，几分钟排好九大平台数周的内容。",
+      feat2_t:"AI 内容生成", feat2_d:"从一个点子或一条链接，生成贴合各平台风格的文案、开头和话题标签。",
+      feat3_t:"智能体自动发帖", feat3_d:"智能体按计划发帖、失败自动重试，并保持每个账号的语气一致。",
+      feat4_t:"会聊天的数据分析", feat4_d:"按账号追踪触达和互动，还能用大白话直接问你的数据。",
+      feat5_t:"团队协作", feat5_d:"工作区、角色和审批流——客户确认后才会真正发布。",
+      feat6_t:"API 接入", feat6_d:"用你自己的系统，以编程方式驱动排期和发布。",
+      how_h2:"如何运作", how_p:"从想法到发布，只要三步。",
+      step1_t:"连接账号", step1_d:"安全绑定你的社媒账号，每个账号有独立的语气档案和发帖规则。",
+      step2_t:"描述你的计划", step2_d:"告诉智能体发什么、多久发一次、发到哪——或者丢进点子，让它替你排好日历。",
+      step3_t:"智能体开跑", step3_d:"它自动生成、排期、发布。你可以审核批准，也可以完全放手让它跑。",
+      price_h2:"定价简单", price_p:"免费开始，等智能体真帮你赚到钱再升级。",
+      plan_free_desc:"适合先试试", free_l1:"绑定 2 个账号", free_l2:"每月 10 篇排期帖", free_l3:"基础 AI 草稿", free_l4:"社区支持",
+      tag_popular:"最受欢迎", per_mo:"/月", plan_pro_desc:"适合个人运营者",
+      pro_l1:"绑定 10 个账号", pro_l2:"不限量排期", pro_l3:"高级 AI 生成", pro_l4:"数据分析 + 最佳时间发帖",
+      plan_ult_desc:"适合代理公司与团队",
+      ult_l1:"账号不限量", ult_l2:"团队角色与审批", ult_l3:"API 接入", ult_l4:"优先支持",
+      coming_soon:"即将开放", coming_soon2:"即将开放", coming_soon3:"即将开放",
+      soon_note:"支付尚未开放——上线动态请关注下方 X。", soon_note2:"支付尚未开放——上线动态请关注下方 X。", soon_note3:"支付尚未开放——上线动态请关注下方 X。",
+      faq_h2:"常见问题",
+      faq1_q:"PostMint AI 什么时候上线？", faq1_a:"产品正在积极开发中。加入候补名单并关注我们的 X——候补用户优先获得使用资格。",
+      faq2_q:"会支持哪些平台？", faq2_a:"路线图规划了 X、Facebook、Instagram、LinkedIn、TikTok、YouTube、Pinterest、Reddit 和 Threads。上线时会明确列出已支持的平台——我们只宣传真实可用的能力。",
+      faq3_q:"和普通排期工具有什么区别？", faq3_a:"普通排期工具等着你来填，PostMint 的智能体在你定的规则内自己规划、起草、发布——价值是省下的人力，不是又一个后台面板。",
+      faq4_q:"可以用来管客户的账号吗？", faq4_a:"可以——Pro 和 Ultimate 档就是为管理多账号设计的，Ultimate 档还带团队角色和审批流。",
+      faq5_q:"要花多少钱？", faq5_a:"规划档位为 Free、Pro 每月 $19、Ultimate 每月 $49。最终定价可能在上线时调整；早期候补用户锁定上线价。",
+      foot_note:"© 2026 PostMint AI. 保留所有权利。PostMint AI 为独立产品，与 X、Meta、Instagram、Facebook、LinkedIn、TikTok、YouTube、Pinterest、Reddit 或 Threads 无关联、未获其背书或赞助。平台名称仅作描述用途。所述产品功能尚在开发中，上线时的可用性可能变化。"
+    }
+  };
+  var lang = "en";
+  var btn = document.getElementById("langToggle");
+  function apply(){
+    var dict = I18N[lang];
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      var k = el.getAttribute("data-i18n");
+      if (dict[k] !== undefined) el.textContent = dict[k];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+      var k = el.getAttribute("data-i18n-html");
+      if (dict[k] !== undefined) el.innerHTML = dict[k];
+    });
+    document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+    btn.textContent = lang === "zh" ? "EN" : "中文";
+  }
+  btn.addEventListener("click", function(){
+    lang = (lang === "en") ? "zh" : "en";
+    apply();
+  });
+})();
+</script>
 
 </body>
 </html>
